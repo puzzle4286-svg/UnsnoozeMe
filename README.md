@@ -19,3 +19,7 @@ Settings → Test alarm rings in 10 s and needs 30 s of motion.
 
 ## Permissions
 Grant notifications on first launch so the countdown notification is visible.
+
+## License
+
+GPL-3.0-or-later. Free to use, study, change and share, and it stays free. See [LICENSE](LICENSE).
